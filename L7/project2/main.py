@@ -1,0 +1,1 @@
+from file1 import add zarf = add(10,20)print(zarf)from users.file2 import is_valid_passwordzarf = is_valid_password('3238239837389273') #Out[99]: Falseprint(zarf)from file3 import calculatorzarf = calculator(10,20,'jam')#from .#from ..#from ...
